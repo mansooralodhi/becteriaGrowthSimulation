@@ -1,1 +1,7 @@
 on: push
+
+jobs:
+  unitest_bacteria: 
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello Word !" 
