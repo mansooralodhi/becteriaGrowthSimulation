@@ -1,13 +1,13 @@
 
 import numpy as np
-from ecoli import Ecoli as Parameters
+from bacteria import Bacteria
 from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 
 class Canvas:
-    def __init__(self, frame, parameters: Parameters):
+    def __init__(self, frame, bacteria: Bacteria):
         
-        fig = self.make_figure(parameters.t, parameters.N_t())
+        fig = self.make_figure(bacteria.specie.t, bacteria.N_t())
         self.widgets(frame, fig)
         self.widgets_layout()
 
