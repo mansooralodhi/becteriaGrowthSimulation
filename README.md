@@ -2,6 +2,10 @@
 
 A Python-based graphical application designed to simulate and visualize bacterial population growth over time. The project uses a modified logistic growth model that responds to environmental factors like temperature, pH levels, and nutrient availability.
 
+## Application Preview
+
+![Bacterial Growth Simulation user interface](ui.png)
+
 ## Features
 
 * **Interactive Simulation**: Adjust temperature, pH, and nutrient levels in real-time using sliders to observe their impact on the growth curve.
@@ -21,11 +25,6 @@ A Python-based graphical application designed to simulate and visualize bacteria
 The simulation is built on the following logistic growth equation:
 
 $$N(t) = \frac{K_{eff}}{1 + \left(\frac{K_{eff} - N_0}{N_0}\right) e^{-r_{eff}(t - \lambda)}}$$
-
-
-
-[Image of a bacterial growth curve showing lag, log, and stationary phases]
-
 
 ### Key Calculations:
 * **Temperature Modifier ($f_T$):** $\exp(-0.5 \cdot (\frac{T - T_{opt}}{T_{\sigma}})^2)$
